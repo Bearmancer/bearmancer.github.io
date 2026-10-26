@@ -1,1 +1,1 @@
-window.COURSE_INDEX = [{ "id": "vietnam-deja-vu", "label": "Vietnam Deja Vu", "href": "vietnam-deja-vu/index.html" }];
+window.COURSE_INDEX = [{"id": "vietnam-deja-vu", "label": "Vietnam Deja Vu", "href": "vietnam-deja-vu/index.html"}, {"id": "answer-sony-columbia-cbs-rca-victor-who-owns-which-label", "label": "Sony, Columbia, CBS, RCA, Victor: who owns which label", "href": "answers/answer-sony-columbia-cbs-rca-victor-who-owns-which-label.html"}];
