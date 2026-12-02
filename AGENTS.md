@@ -6,7 +6,7 @@ Static GitHub Pages site; layout in `docs/adr/0001-site-structure.md`.
 
 ### Issue tracker
 
-Issues and specs are GitHub issues on `Bearmancer/bearmancer.github.io`, managed with `gh`.
+Issues and specs are Fibery issues in space `Dev` (initiative `bearmancer.github.io`); one pull request closes one project. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
