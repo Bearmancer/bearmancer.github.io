@@ -67,15 +67,8 @@ def render_hub(found: list[tuple[str, dict]]) -> str:
     sections = []
     for subject in sorted({s for s, _ in found}):
         items = sorted((i for s, i in found if s == subject), key=lambda i: i["label"])
-        rows = "".join(
-            f'<tr><td>{n}</td><td><a href="{item["href"]}">'
-            f"{html.escape(item['label'], quote=False)}</a></td></tr>"
-            for n, item in enumerate(items, 1)
-        )
-        sections.append(
-            f'<h2 class="subject-heading">{html.escape(subject)}</h2>\n'
-            f'<table class="hub-table numbered"><tr><th>#</th><th>Topic</th></tr>{rows}</table>\n'
-        )
+        rows = "".join(f'<tr><td>{n}</td><td><a href="{item["href"]}">{html.escape(item["label"], quote=False)}</a></td></tr>' for n, item in enumerate(items, 1))
+        sections.append(f'<h2 class="subject-heading">{html.escape(subject)}</h2>\n<table class="hub-table numbered"><tr><th>#</th><th>Topic</th></tr>{rows}</table>\n')
     new, count = re.subn(
         r"(<h1>Index</h1>\n).*?(?=[ \t]*<script src=)",
         lambda m: m[1] + "".join(sections),
