@@ -10,7 +10,7 @@ Issues and specs are Fibery issues in space `Dev` (initiative `bearmancer.github
 
 ### Triage labels
 
-Default five-role vocabulary (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`).
+Four labels in use; `wontfix` is not used. The mapping is in `docs/agents/triage-labels.md`.
 
 ### Domain docs
 
