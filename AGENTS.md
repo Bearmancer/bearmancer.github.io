@@ -6,11 +6,11 @@ Static GitHub Pages site; layout in `docs/adr/0001-site-structure.md`.
 
 ### Issue tracker
 
-Issues and specs are GitHub issues on `Bearmancer/bearmancer.github.io`, managed with `gh`.
+Issues and specs are Fibery issues in space `Dev` (initiative `bearmancer.github.io`); a project is a persistent topic, never one per issue. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
-Default five-role vocabulary (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`).
+Skill roles map to `Dev/Labels` values; `wontfix` is not used. The mapping is in `docs/agents/triage-labels.md`.
 
 ### Domain docs
 
