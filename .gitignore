@@ -1,15 +1,7 @@
 # Local agent and tool state (never published)
 .omc/
-.omo/
-.opencode/
-.gemini/
 .agents/
 .codegraph/
-
-# BEGIN oh-my-opencode-slim worktrees
-.slim/worktrees/
-.slim/worktrees.json
-# END oh-my-opencode-slim worktrees
 
 # deepwork state (local only)
 .slim/deepwork/
