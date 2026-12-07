@@ -3,9 +3,6 @@
 .agents/
 .codegraph/
 
-# deepwork state (local only)
-.slim/deepwork/
-
 # Claude Code per-user and worktree state (.claude/ itself is tracked)
 .claude/settings.local.json
 .claude/worktrees/
