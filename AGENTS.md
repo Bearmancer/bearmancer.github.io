@@ -14,4 +14,4 @@ Default five-role vocabulary (`needs-triage`, `needs-info`, `ready-for-agent`, `
 
 ### Domain docs
 
-Decisions are ADRs in `docs/adr/` (site structure: `docs/adr/0001-site-structure.md`). No glossary.
+Decisions are ADRs in `docs/adr/` (site structure: `docs/adr/0001-site-structure.md`). Glossary: `GLOSSARY.md`.
