@@ -37,6 +37,7 @@ Rules for every course:
 - Keep the `<h1>` and `<meta name="subject">` in each page; the hub generator reads both.
 - After changing pages or the chapter list, run `uv run build.py` from the repo root. Never hand-edit the generated hub tables or `assets/course-index.js`.
 - Link shared assets (`lesson.css`, `shell.js`, `course-index.js`) from `assets/` by relative path.
+- `build.py` formats its output with `dprint`, so `dprint` must be on `PATH`; `--check` then matches the committed files.
 - Test with `uv run build.py --check` from the repo root.
 
 ## Subdirectories
