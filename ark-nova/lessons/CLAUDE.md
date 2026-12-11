@@ -1,4 +1,4 @@
-**Parent context:** `../CLAUDE.md`
+**Parent context:** `../../CLAUDE.md`
 
 # lessons
 
@@ -19,24 +19,6 @@ Chapter pages for the Ark Nova course, in reading order.
 | `07-ch7-at-the-table.html`                    | Chapter 7: At the Table: Setup, Player Counts, and Solo |
 | `08-ch8-playing-the-hand-youre-dealt.html`    | Chapter 8: Playing the Hand You're Dealt                |
 | `09-ch9-marine-worlds-in-five-minutes.html`   | Chapter 9: Marine Worlds in Five Minutes                |
-
-## For AI Agents
-
-### Working In This Directory
-
-- Name every chapter `NN-chN-slug.html`. `build.py` exits on any other name, and the number sets the order and the "N ·" prefix in the hub.
-- Link shared assets with `../../assets/`; never copy them into this folder.
-- After adding, removing or renaming a chapter, run `uv run build.py` from the repo root.
-
-### Testing Requirements
-
-- From the repo root: `uv run build.py --check`.
-
-## Dependencies
-
-### Internal
-
-- `../../assets/` (lesson.css, shell.js, course-index.js), linked by relative path.
 
 ## Manual Notes
 

@@ -1,4 +1,4 @@
-**Parent context:** `../CLAUDE.md`
+**Parent context:** `../../CLAUDE.md`
 
 # lessons
 
@@ -16,24 +16,6 @@ Chapter pages for The Soph Family course, in reading order.
 | `04-ch4-wisdom-suffix.html`    | Chapter 4: The Quality Branch: Wisdom as a Suffix      |
 | `05-ch5-three-sophys.html`     | Chapter 5: Three Words Wearing One Spelling            |
 | `06-ch6-the-whole-map.html`    | Chapter 6: The Whole Map                               |
-
-## For AI Agents
-
-### Working In This Directory
-
-- Name every chapter `NN-chN-slug.html`. `build.py` exits on any other name, and the number sets the order and the "N ·" prefix in the hub.
-- Link shared assets with `../../assets/`; never copy them into this folder.
-- After adding, removing or renaming a chapter, run `uv run build.py` from the repo root.
-
-### Testing Requirements
-
-- From the repo root: `uv run build.py --check`.
-
-## Dependencies
-
-### Internal
-
-- `../../assets/` (lesson.css, shell.js, course-index.js), linked by relative path.
 
 ## Manual Notes
 

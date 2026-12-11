@@ -17,7 +17,7 @@ Architecture decision records for the site. Each record is a numbered markdown f
 ### Working In This Directory
 
 - Add a new decision as the next `NNNN-slug.md`.
-- Change a decision by rewriting its ADR in place, and every other doc that states it. Do not append an amendment or addendum.
+- Change a decision by rewriting its ADR in place, and every other doc that states it. Do not append a note that changes it.
 - Keep plans and drafts out of the repo; only published artifacts are tracked (see `0001-site-structure.md`).
 
 ### Testing Requirements
