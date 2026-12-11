@@ -1,1 +1,18 @@
 .omc/
+
+# local-markdown issue tracker (local only)
+.scratch/
+
+# BEGIN oh-my-opencode-slim worktrees
+.slim/worktrees/
+.slim/worktrees.json
+# END oh-my-opencode-slim worktrees
+
+# deepwork state (local only)
+.slim/deepwork/
+
+# local codegraph index
+.codegraph/
+
+work/
+_ledger/**/work/
