@@ -2,8 +2,6 @@
 
 # reference
 
-**Generated:** 2026-12-11 · **Updated:** 2026-12-11
-
 ## Purpose
 
 Reference pages for the Ark Nova course: quick lookups, not chapters. They are linked from the course landing page.

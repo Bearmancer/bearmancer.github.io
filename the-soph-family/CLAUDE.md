@@ -2,8 +2,6 @@
 
 # the-soph-family
 
-**Generated:** 2026-12-11 · **Updated:** 2026-12-11
-
 ## Purpose
 
 Published course "The Soph Family" (subject Etymology): a landing page and six chapters on the etymology of the "soph" word family.

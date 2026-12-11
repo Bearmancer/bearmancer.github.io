@@ -2,8 +2,6 @@
 
 # docs
 
-**Generated:** 2026-12-11 · **Updated:** 2026-12-11
-
 ## Purpose
 
 Project documentation. This folder holds no pages of its own; the architecture decision records live in `adr/`.

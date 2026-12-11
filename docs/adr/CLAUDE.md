@@ -2,8 +2,6 @@
 
 # adr
 
-**Generated:** 2026-12-11 · **Updated:** 2026-12-11
-
 ## Purpose
 
 Architecture decision records for the site. Each record is a numbered markdown file (`NNNN-slug.md`) with status, context, decision and consequences.

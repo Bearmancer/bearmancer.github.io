@@ -2,8 +2,6 @@
 
 # ai-debt-yields-eisman
 
-**Generated:** 2026-12-11 · **Updated:** 2026-12-11
-
 ## Purpose
 
 Published course "Ai Debt Yields Eisman" (subject Finance): a landing page and four chapters on AI infrastructure debt, US and sovereign yields, and the French sovereign debt crisis.

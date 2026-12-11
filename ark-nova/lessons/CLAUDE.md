@@ -2,8 +2,6 @@
 
 # lessons
 
-**Generated:** 2026-12-11 · **Updated:** 2026-12-11
-
 ## Purpose
 
 Chapter pages for the Ark Nova course, in reading order.

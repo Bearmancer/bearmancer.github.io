@@ -2,8 +2,6 @@
 
 # hitler-vienna-years
 
-**Generated:** 2026-12-11 · **Updated:** 2026-12-11
-
 ## Purpose
 
 Published course "Hitler Vienna Years" (subject History): a landing page and two chapters on Vienna before the flight to Munich.

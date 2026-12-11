@@ -2,8 +2,6 @@
 
 # what-comedy-means
 
-**Generated:** 2026-12-11 · **Updated:** 2026-12-11
-
 ## Purpose
 
 Published course "What Comedy Means" (subject Philosophy): a landing page and four chapters on the shape, permission and rules of comedy, with Kant.

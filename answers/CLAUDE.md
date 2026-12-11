@@ -2,8 +2,6 @@
 
 # answers
 
-**Generated:** 2026-12-11 · **Updated:** 2026-12-11
-
 ## Purpose
 
 Short standalone findings and verdicts, one HTML page each. `answer-*.html` pages are listed on the hub under their `subject` meta. `verify-*.html` pages carry `<meta name="robots" content="noindex">`: they stay off the hub and out of the site feed, and are reached by direct link only (ADR 0001).

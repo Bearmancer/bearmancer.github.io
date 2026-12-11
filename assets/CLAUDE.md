@@ -2,8 +2,6 @@
 
 # assets
 
-**Generated:** 2026-12-11 · **Updated:** 2026-12-11
-
 ## Purpose
 
 Site-wide shared assets. Every page links these files by relative path; no page copies them.

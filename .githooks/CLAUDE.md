@@ -2,8 +2,6 @@
 
 # .githooks
 
-**Generated:** 2026-12-11 · **Updated:** 2026-12-11
-
 ## Purpose
 
 Git hook scripts for this repository. The one hook here formats the project before every commit.

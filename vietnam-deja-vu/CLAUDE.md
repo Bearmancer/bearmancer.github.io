@@ -2,8 +2,6 @@
 
 # vietnam-deja-vu
 
-**Generated:** 2026-12-11 · **Updated:** 2026-12-11
-
 ## Purpose
 
 Published course "Vietnam Deja Vu" (subject History): a landing page and one chapter.

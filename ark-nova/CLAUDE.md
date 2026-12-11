@@ -2,8 +2,6 @@
 
 # ark-nova
 
-**Generated:** 2026-12-11 · **Updated:** 2026-12-11
-
 ## Purpose
 
 Published course "Ark Nova" (subject Board gaming): a landing page, nine chapters and three reference pages.

@@ -2,8 +2,6 @@
 
 # kant-ethics
 
-**Generated:** 2026-12-11 · **Updated:** 2026-12-11
-
 ## Purpose
 
 Published course "Kant and the Rivals of Ethics" (subject Philosophy): a landing page and six chapters that set Kant against rival accounts of moral action.

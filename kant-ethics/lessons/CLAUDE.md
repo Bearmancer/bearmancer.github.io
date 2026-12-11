@@ -2,8 +2,6 @@
 
 # lessons
 
-**Generated:** 2026-12-11 · **Updated:** 2026-12-11
-
 ## Purpose
 
 Chapter pages for the Kant and the Rivals of Ethics course, in reading order.
