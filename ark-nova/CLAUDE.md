@@ -4,7 +4,7 @@
 
 ## Purpose
 
-Published course "Ark Nova" (subject Board gaming): a landing page, the chapters and three reference pages.
+Published course "Ark Nova" (subject Board gaming): a landing page, the chapters and the reference pages.
 
 ## Key Files
 
