@@ -4,7 +4,7 @@
 
 ## Purpose
 
-Published course "Hitler Vienna Years" (subject History): a landing page and two chapters on Vienna before the flight to Munich.
+Published course "Hitler Vienna Years" (subject History): a landing page and the chapters on Vienna before the flight to Munich.
 
 ## Key Files
 

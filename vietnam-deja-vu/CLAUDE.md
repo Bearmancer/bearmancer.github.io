@@ -4,7 +4,7 @@
 
 ## Purpose
 
-Published course "Vietnam Deja Vu" (subject History): a landing page and one chapter.
+Published course "Vietnam Deja Vu" (subject History): a landing page and the chapter.
 
 ## Key Files
 

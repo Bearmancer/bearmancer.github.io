@@ -4,7 +4,7 @@
 
 ## Purpose
 
-Published course "Kant and the Rivals of Ethics" (subject Philosophy): a landing page and six chapters that set Kant against rival accounts of moral action.
+Published course "Kant and the Rivals of Ethics" (subject Philosophy): a landing page and the chapters that set Kant against rival accounts of moral action.
 
 ## Key Files
 

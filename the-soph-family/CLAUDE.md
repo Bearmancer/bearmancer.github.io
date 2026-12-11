@@ -4,7 +4,7 @@
 
 ## Purpose
 
-Published course "The Soph Family" (subject Etymology): a landing page and six chapters on the etymology of the "soph" word family.
+Published course "The Soph Family" (subject Etymology): a landing page and the chapters on the etymology of the "soph" word family.
 
 ## Key Files
 

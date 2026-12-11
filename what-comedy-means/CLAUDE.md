@@ -4,7 +4,7 @@
 
 ## Purpose
 
-Published course "What Comedy Means" (subject Philosophy): a landing page and four chapters on the shape, permission and rules of comedy, with Kant.
+Published course "What Comedy Means" (subject Philosophy): a landing page and the chapters on the shape, permission and rules of comedy, with Kant.
 
 ## Key Files
 

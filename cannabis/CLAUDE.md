@@ -4,7 +4,7 @@
 
 ## Purpose
 
-Published course "Cannabis" (subject Health): a landing page and seven chapters, one per substance: cannabis, psilocybin, MDMA, ketamine, LSD, ibogaine, and DMT and ayahuasca.
+Published course "Cannabis" (subject Health): a landing page and the chapters, one per substance: cannabis, psilocybin, MDMA, ketamine, LSD, ibogaine, and DMT and ayahuasca.
 
 ## Key Files
 
