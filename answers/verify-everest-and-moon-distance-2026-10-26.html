@@ -1,15 +1,16 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en" data-size="M">
 	<head>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="robots" content="noindex" />
 		<script>
-			try {
-				var t = localStorage.getItem("theme");
-				if (t === "light" || t === "dark")
-					document.documentElement.setAttribute("data-theme", t);
-			} catch (e) {}
+		try {
+			var t = localStorage.getItem("theme");
+			if (t === "light" || t === "dark") {
+				document.documentElement.setAttribute("data-theme", t);
+			}
+		} catch (e) {}
 		</script>
 		<title>Everest And Moon Distance</title>
 		<link rel="stylesheet" href="../assets/lesson.css" />
@@ -17,17 +18,14 @@
 	<body>
 		<header class="A-bar">
 			<div class="row">
-				<label class="grp"
-					><span class="lbl">Topic</span
-					><select
+				<label class="grp"><span class="lbl">Topic</span><select
 						aria-label="Topic"
 						data-current="verify-everest-and-moon-distance-2026-10-26"
 						data-topic
-					></select></label
-				><span class="sep" aria-hidden="true"></span>
+					>
+					</select></label><span class="sep" aria-hidden="true"></span>
 				<div class="type-panel">
-					<span class="aa" aria-hidden="true">Aa</span
-					><select aria-label="Font" data-font-select>
+					<span class="aa" aria-hidden="true">Aa</span><select aria-label="Font" data-font-select>
 						<option>Literata</option>
 						<option>Source Serif 4</option>
 						<option>Newsreader</option>
@@ -39,13 +37,15 @@
 						<option>Atkinson Hyperlegible</option>
 						<option>Inter</option>
 						<option>IBM Plex Sans</option>
-						<option selected>Charter</option></select
-					><select aria-label="Size" data-size-select>
+						<option selected>Charter</option>
+					</select>
+					<select aria-label="Size" data-size-select>
 						<option>S</option>
 						<option selected>M</option>
 						<option>L</option>
-						<option>XL</option></select
-					><button
+						<option>XL</option>
+					</select>
+					<button
 						type="button"
 						data-theme-toggle
 						aria-label="Colour theme: auto. Activate to change."
@@ -73,9 +73,7 @@
 			<h3>Sources read (2)</h3>
 			<ul class="sources-read">
 				<li>
-					<a href="https://oceanservice.noaa.gov/facts/highestpoint.html"
-						>NOAA National Ocean Service</a
-					>
+					<a href="https://oceanservice.noaa.gov/facts/highestpoint.html">NOAA National Ocean Service</a>
 					<span class="small">(T1)</span>
 				</li>
 				<li>
@@ -86,10 +84,9 @@
 			<h3>Sources failed to grab (1)</h3>
 			<ul class="sources-failed">
 				<li>
-					https://ui.adsabs.harvard.edu/abs/2019JBAA..129...27M/abstract: plain
-					fetch returns HTTP 405 (no auditable URL found); seen only as a search
-					highlight: Meeus (JBAA 2019) gives the time-mean Earth-Moon distance
-					as 385,000 km, not 384,400 km
+					https://ui.adsabs.harvard.edu/abs/2019JBAA..129...27M/abstract: plain fetch returns HTTP 405 (no
+					auditable URL found); seen only as a search highlight: Meeus (JBAA 2019) gives the time-mean
+					Earth-Moon distance as 385,000 km, not 384,400 km
 				</li>
 			</ul>
 		</section>
