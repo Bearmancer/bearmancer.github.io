@@ -7,6 +7,8 @@ uv run build.py --check  fail on stale output or broken local links
 import html
 import json
 import re
+import shutil
+import subprocess
 import sys
 from pathlib import Path
 
@@ -17,6 +19,16 @@ FEED = ROOT / "assets" / "course-index.js"
 
 def read(path: Path) -> str:
     return path.read_bytes().decode("utf-8").replace("\r\n", "\n")
+
+
+def formatted(path: Path, text: str) -> str:
+    tool = shutil.which("dprint")
+    if not tool:
+        sys.exit("dprint is not on PATH; build.py formats its output with it")
+    done = subprocess.run([tool, "fmt", "--stdin", str(path)], input=text.encode("utf-8"), capture_output=True)
+    if done.returncode:
+        sys.exit(f"dprint failed on {path.name}: {done.stderr.decode('utf-8', 'replace').strip()}")
+    return done.stdout.decode("utf-8").replace("\r\n", "\n")
 
 
 def heading(page: Path) -> str:
@@ -93,7 +105,7 @@ def broken_links() -> list[str]:
 
 def main() -> None:
     found = pieces()
-    outputs = {FEED: render_feed(found), HUB: render_hub(found)}
+    outputs = {FEED: formatted(FEED, render_feed(found)), HUB: formatted(HUB, render_hub(found))}
     check = "--check" in sys.argv[1:]
     problems = []
     for path, text in outputs.items():
