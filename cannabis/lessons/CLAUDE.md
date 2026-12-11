@@ -1,4 +1,4 @@
-**Parent context:** `../CLAUDE.md`
+**Parent context:** `../../CLAUDE.md`
 
 # lessons
 
@@ -17,24 +17,6 @@ Chapter pages for the Cannabis course, in reading order.
 | `05-ch5-lsd.html`               | Chapter 5: LSD               |
 | `06-ch6-ibogaine.html`          | Chapter 6: Ibogaine          |
 | `07-ch7-dmt-and-ayahuasca.html` | Chapter 7: DMT and ayahuasca |
-
-## For AI Agents
-
-### Working In This Directory
-
-- Name every chapter `NN-chN-slug.html`. `build.py` exits on any other name, and the number sets the order and the "N ·" prefix in the hub.
-- Link shared assets with `../../assets/`; never copy them into this folder.
-- After adding, removing or renaming a chapter, run `uv run build.py` from the repo root.
-
-### Testing Requirements
-
-- From the repo root: `uv run build.py --check`.
-
-## Dependencies
-
-### Internal
-
-- `../../assets/` (lesson.css, shell.js, course-index.js), linked by relative path.
 
 ## Manual Notes
 

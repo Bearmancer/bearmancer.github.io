@@ -6,29 +6,44 @@ Static GitHub Pages site; layout in `docs/adr/0001-site-structure.md`.
 
 ### Issue tracker
 
-Issues and specs are GitHub issues on `Bearmancer/bearmancer.github.io`, managed with `gh`.
+Issues and specs are Fibery `Dev/Issue`s in space `Dev`, under the top-level project `bearmancer.github.io`. Call shapes are in `~/.agents/references/fibery-mcp.md`.
 
 ### Triage labels
 
-Default five-role vocabulary (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`).
+Four-role vocabulary: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`.
 
 ### Domain docs
 
 Decisions are ADRs in `docs/adr/` (site structure: `docs/adr/0001-site-structure.md`). Glossary: `GLOSSARY.md`.
 
+## Courses
+
+Each course directory holds an `index.html` landing page and a `lessons/` folder of chapter pages named `NN-chN-slug.html`; `lessons/CLAUDE.md` lists the chapters.
+
+| Directory                | Course                        | Subject      | Covers                                                                                                |
+| ------------------------ | ----------------------------- | ------------ | ----------------------------------------------------------------------------------------------------- |
+| `ai-debt-yields-eisman/` | Ai Debt Yields Eisman         | Finance      | AI infrastructure debt, US and sovereign yields, and the French sovereign debt crisis                 |
+| `ark-nova/`              | Ark Nova                      | Board gaming | the Ark Nova board game; also holds `reference/` (cheat sheet, game glossary, icon reference)         |
+| `cannabis/`              | Cannabis                      | Health       | one chapter per substance: cannabis, psilocybin, MDMA, ketamine, LSD, ibogaine, and DMT and ayahuasca |
+| `hitler-vienna-years/`   | Hitler Vienna Years           | History      | Vienna before the flight to Munich                                                                    |
+| `kant-ethics/`           | Kant and the Rivals of Ethics | Philosophy   | Kant set against rival accounts of moral action                                                       |
+| `the-soph-family/`       | The Soph Family               | Etymology    | the etymology of the "soph" word family                                                               |
+| `vietnam-deja-vu/`       | Vietnam Deja Vu               | History      | Vietnam history                                                                                       |
+| `what-comedy-means/`     | What Comedy Means             | Philosophy   | the shape, permission and rules of comedy, with Kant                                                  |
+
+Rules for every course:
+
+- Name every chapter `NN-chN-slug.html`. `build.py` exits on any other name, and the number sets the order and the "N ·" prefix in the hub.
+- Keep the `<h1>` and `<meta name="subject">` in each page; the hub generator reads both.
+- After changing pages or the chapter list, run `uv run build.py` from the repo root. Never hand-edit the generated hub tables or `assets/course-index.js`.
+- Link shared assets (`lesson.css`, `shell.js`, `course-index.js`) from `assets/` by relative path.
+- Test with `uv run build.py --check` from the repo root.
+
 ## Subdirectories
 
-| Directory                | Purpose                                                                                       |
-| ------------------------ | --------------------------------------------------------------------------------------------- |
-| `.githooks/`             | Git pre-commit hook that runs `dprint fmt` (see `.githooks/CLAUDE.md`)                        |
-| `ai-debt-yields-eisman/` | Published course on AI debt and sovereign yields (see `ai-debt-yields-eisman/CLAUDE.md`)      |
-| `answers/`               | Short findings and noindex verdict pages (see `answers/CLAUDE.md`)                            |
-| `ark-nova/`              | Published course on the Ark Nova board game (see `ark-nova/CLAUDE.md`)                        |
-| `assets/`                | Shared stylesheet, reader script and generated course feed (see `assets/CLAUDE.md`)           |
-| `cannabis/`              | Published course on cannabis and psychoactive substances (see `cannabis/CLAUDE.md`)           |
-| `docs/`                  | Project documentation and ADRs (see `docs/CLAUDE.md`)                                         |
-| `hitler-vienna-years/`   | Published course on the Vienna years (see `hitler-vienna-years/CLAUDE.md`)                    |
-| `kant-ethics/`           | Published course on Kant and rival ethics (see `kant-ethics/CLAUDE.md`)                       |
-| `the-soph-family/`       | Published course on the etymology of the "soph" word family (see `the-soph-family/CLAUDE.md`) |
-| `vietnam-deja-vu/`       | Published course on Vietnam history (see `vietnam-deja-vu/CLAUDE.md`)                         |
-| `what-comedy-means/`     | Published course on the philosophy of comedy (see `what-comedy-means/CLAUDE.md`)              |
+| Directory    | Purpose                                                                             |
+| ------------ | ----------------------------------------------------------------------------------- |
+| `.githooks/` | Git pre-commit hook that runs `dprint fmt` (see `.githooks/CLAUDE.md`)              |
+| `answers/`   | Short findings and noindex verdict pages (see `answers/CLAUDE.md`)                  |
+| `assets/`    | Shared stylesheet, reader script and generated course feed (see `assets/CLAUDE.md`) |
+| `docs/`      | Project documentation and ADRs (see `docs/CLAUDE.md`)                               |
