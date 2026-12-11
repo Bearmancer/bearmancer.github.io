@@ -13,10 +13,10 @@ Short standalone findings and verdicts, one HTML page each. `answer-*.html` page
 | `answer-bernie-sanders-criticisms.html`                         | Listed (Politics): documented criticisms of Bernie Sanders beyond politics       |
 | `answer-shivaji-memory-and-reality.html`                        | Listed (History): Shivaji, nationalist memory and the seventeenth-century record |
 | `answer-sony-columbia-cbs-rca-victor-who-owns-which-label.html` | Listed (Music): which company owns which record label                            |
-| `verify-ai-bubble-ed-zitron-2026-10-30.html`                    | Verdict, noindex: Ed Zitron and the AI bubble                                    |
+| `verify-ai-bubble-ed-zitron-<date>.html`                        | Verdict, noindex: Ed Zitron and the AI bubble                                    |
 | `verify-did-kim-jong-il-kill-his-father.html`                   | Verdict, noindex: whether Kim Jong-il killed his father                          |
-| `verify-everest-and-moon-distance-2026-10-26.html`              | Verdict, noindex: Everest and Moon distance claims                               |
-| `verify-josh-brown-ai-bubble-2026-11-01.html`                   | Verdict, noindex: Josh Brown and the AI bubble                                   |
+| `verify-everest-and-moon-distance-<date>.html`                  | Verdict, noindex: Everest and Moon distance claims                               |
+| `verify-josh-brown-ai-bubble-<date>.html`                       | Verdict, noindex: Josh Brown and the AI bubble                                   |
 
 ## For AI Agents
 
