@@ -8,18 +8,18 @@ Chapter pages for the J.K. Rowling and Trans People course, in reading order.
 
 ## Key Files
 
-| File                                                | Description                                                      |
-| --------------------------------------------------- | ---------------------------------------------------------------- |
-| `01-ch1-method-and-the-prior-record.html`           | Chapter 1: Method, and the Documented Prior Record               |
-| `02-ch2-the-road-in-2017-2019.html`                 | Chapter 2: The Road In: Likes, Harassment, Forstater (2017–2019) |
-| `03-ch3-june-2020-the-trigger-and-the-essay.html`   | Chapter 3: June–August 2020: The Trigger and the Essay           |
-| `04-ch4-2021-2023-hardening-and-the-thin-year.html` | Chapter 4: 2021–2023: Hardening and the Thin Year                |
-| `05-ch5-2024-escalation.html`                       | Chapter 5: 2024: Escalation                                      |
-| `06-ch6-2025-2026-legal-victory-and-money.html`     | Chapter 6: 2025–2026: Legal Victory and Institutionalisation     |
-| `07-ch7-her-stated-doctrine.html`                   | Chapter 7: Her Stated Doctrine                                   |
-| `08-ch8-reception-and-impact.html`                  | Chapter 8: Reception and Impact                                  |
-| `09-ch9-why-she-plunged-in.html`                    | Chapter 9: Why She Plunged In                                    |
-| `10-ch10-corrections-and-residual-uncertainty.html` | Chapter 10: Corrections Register and Residual Uncertainty        |
+| File                                        | Description                                  |
+| ------------------------------------------- | -------------------------------------------- |
+| `01-ch1-sources-and-method.html`            | Chapter 1: Sources and Method                |
+| `02-ch2-the-public-record-before-2019.html` | Chapter 2: The Public Record before 2019     |
+| `03-ch3-the-road-in-2017-2019.html`         | Chapter 3: The Road In, 2017–2019            |
+| `04-ch4-june-august-2020.html`              | Chapter 4: June–August 2020                  |
+| `05-ch5-2021-2023.html`                     | Chapter 5: 2021–2023                         |
+| `06-ch6-2024.html`                          | Chapter 6: 2024                              |
+| `07-ch7-2025-2026.html`                     | Chapter 7: 2025–2026                         |
+| `08-ch8-the-doctrine.html`                  | Chapter 8: The Doctrine                      |
+| `09-ch9-reception-and-impact.html`          | Chapter 9: Reception and Impact              |
+| `10-ch10-findings-corrections-limits.html`  | Chapter 10: Findings, Corrections and Limits |
 
 ## Manual Notes
 

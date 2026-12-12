@@ -101,47 +101,46 @@ window.COURSE_INDEX = [
 		"id": "jk-rowling-trans-views",
 		"label": "J.K. Rowling and Trans People",
 		"href": "jk-rowling-trans-views/index.html",
-		"chapters": [{
-			"id": "ch1",
-			"label": "1 · Method, and the Documented Prior Record",
-			"href": "jk-rowling-trans-views/lessons/01-ch1-method-and-the-prior-record.html",
-		}, {
-			"id": "ch2",
-			"label": "2 · The Road In: Likes, Harassment, Forstater (2017–2019)",
-			"href": "jk-rowling-trans-views/lessons/02-ch2-the-road-in-2017-2019.html",
-		}, {
-			"id": "ch3",
-			"label": "3 · June–August 2020: The Trigger and the Essay",
-			"href": "jk-rowling-trans-views/lessons/03-ch3-june-2020-the-trigger-and-the-essay.html",
-		}, {
-			"id": "ch4",
-			"label": "4 · 2021–2023: Hardening and the Thin Year",
-			"href": "jk-rowling-trans-views/lessons/04-ch4-2021-2023-hardening-and-the-thin-year.html",
-		}, {
-			"id": "ch5",
-			"label": "5 · 2024: Escalation",
-			"href": "jk-rowling-trans-views/lessons/05-ch5-2024-escalation.html",
-		}, {
-			"id": "ch6",
-			"label": "6 · 2025–2026: Legal Victory and Institutionalisation",
-			"href": "jk-rowling-trans-views/lessons/06-ch6-2025-2026-legal-victory-and-money.html",
-		}, {
-			"id": "ch7",
-			"label": "7 · Her Stated Doctrine",
-			"href": "jk-rowling-trans-views/lessons/07-ch7-her-stated-doctrine.html",
-		}, {
-			"id": "ch8",
-			"label": "8 · Reception and Impact",
-			"href": "jk-rowling-trans-views/lessons/08-ch8-reception-and-impact.html",
-		}, {
-			"id": "ch9",
-			"label": "9 · Why She Plunged In",
-			"href": "jk-rowling-trans-views/lessons/09-ch9-why-she-plunged-in.html",
-		}, {
-			"id": "ch10",
-			"label": "10 · Corrections Register and Residual Uncertainty",
-			"href": "jk-rowling-trans-views/lessons/10-ch10-corrections-and-residual-uncertainty.html",
-		}],
+		"chapters": [
+			{
+				"id": "ch1",
+				"label": "1 · Sources and Method",
+				"href": "jk-rowling-trans-views/lessons/01-ch1-sources-and-method.html",
+			},
+			{
+				"id": "ch2",
+				"label": "2 · The Public Record before 2019",
+				"href": "jk-rowling-trans-views/lessons/02-ch2-the-public-record-before-2019.html",
+			},
+			{
+				"id": "ch3",
+				"label": "3 · The Road In, 2017–2019",
+				"href": "jk-rowling-trans-views/lessons/03-ch3-the-road-in-2017-2019.html",
+			},
+			{
+				"id": "ch4",
+				"label": "4 · June–August 2020",
+				"href": "jk-rowling-trans-views/lessons/04-ch4-june-august-2020.html",
+			},
+			{ "id": "ch5", "label": "5 · 2021–2023", "href": "jk-rowling-trans-views/lessons/05-ch5-2021-2023.html" },
+			{ "id": "ch6", "label": "6 · 2024", "href": "jk-rowling-trans-views/lessons/06-ch6-2024.html" },
+			{ "id": "ch7", "label": "7 · 2025–2026", "href": "jk-rowling-trans-views/lessons/07-ch7-2025-2026.html" },
+			{
+				"id": "ch8",
+				"label": "8 · The Doctrine",
+				"href": "jk-rowling-trans-views/lessons/08-ch8-the-doctrine.html",
+			},
+			{
+				"id": "ch9",
+				"label": "9 · Reception and Impact",
+				"href": "jk-rowling-trans-views/lessons/09-ch9-reception-and-impact.html",
+			},
+			{
+				"id": "ch10",
+				"label": "10 · Findings, Corrections and Limits",
+				"href": "jk-rowling-trans-views/lessons/10-ch10-findings-corrections-limits.html",
+			},
+		],
 	},
 	{
 		"id": "kant-ethics",
