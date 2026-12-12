@@ -140,6 +140,11 @@ window.COURSE_INDEX = [
 				"label": "10 · Findings, Corrections and Limits",
 				"href": "jk-rowling-trans-views/lessons/10-ch10-findings-corrections-limits.html",
 			},
+			{
+				"id": "ch11",
+				"label": "11 · The Factual Record: Incidents, People and Laws She Cites",
+				"href": "jk-rowling-trans-views/lessons/11-ch11-the-factual-record.html",
+			},
 		],
 	},
 	{
