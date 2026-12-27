@@ -12,7 +12,9 @@
 		"listIndentKind": "pythonMarkdown"
 	},
 	"toml": {},
-	"yaml": {},
+	"yaml": {
+		"dashSpacing": "indent"
+	},
 	"pwsh": {},
 	"ruff": {
 		"indentStyle": "tab"
@@ -63,7 +65,6 @@
 		"**/*.bash"
 	],
 	"excludes": [
-		"**/*-lock.json",
 		"**/node_modules",
 		"**/__pycache__"
 	],
