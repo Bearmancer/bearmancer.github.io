@@ -28,11 +28,7 @@
 		"includeGenerated": true
 	},
 	"shfmt": {
-		"associations": [
-			"**/*.{sh,bash}",
-			"**/hooks/pre-commit",
-			"**/hooks/git/*"
-		]
+		"associations": "**/*.{sh,bash}"
 	},
 	"exec": {
 		"cwd": "${originConfigDir}",
