@@ -1,3 +1,59 @@
 {
-	"extends": "https://raw.githubusercontent.com/Bearmancer/skills/42e7938691d469c9ce65ba37b7b850190b40dac4/dprint.json@43e6742723700ddfb1b9af77ed7517f6ea82ee204bf92a94097919bf67c34fca"
+	"lineWidth": 120,
+	"useTabs": true,
+	"indentWidth": 4,
+	"newLineKind": "auto",
+	"json": {
+		"indentWidth": 2
+	},
+	"markdown": {
+		"associations": "**/*.md",
+		"listIndentKind": "pythonMarkdown"
+	},
+	"yaml": {
+		"dashSpacing": "indent"
+	},
+	"markup": {
+		"associations": "**/*.pubxml",
+		"overrides": {
+			"files": "**/*.pubxml",
+			"printWidth": 1000
+		}
+	},
+	"ruff": {
+		"indentStyle": "tab"
+	},
+	"csharpier": {
+		"lineWidth": 100,
+		"includeGenerated": true
+	},
+	"shfmt": {
+		"associations": "**/*.{sh,bash}"
+	},
+	"exec": {
+		"cwd": "${originConfigDir}",
+		"commands": [
+			{
+				"command": "bun -e \"const S = String.fromCharCode, N = S(10), T = S(9), M = S(57344), L = (await Bun.stdin.text()).split(N), C = L[0].trimEnd() === '---' ? L.findIndex((l, i) => i > 0 && l.trimEnd() === '---') : -1, R = (i, n) => Bun.markdown.html(L.with(i, ' '.repeat(n) + M + L[i].slice(n)).slice(C + 1).join(N)).split(M)[0].match(/ *$/)[0].length; await Bun.write(Bun.stdout, L.map((l, i) => { const n = l.match(/^ */)[0].length; if (i <= C || n < 4 || !l.trim()) return l; const d = Math.min(Math.ceil((n - R(i, n)) / 4), Math.floor(n / 4)); return T.repeat(d) + l.slice(d * 4); } ).join(N));\"",
+				"exts": [
+					"md"
+				]
+			}
+		],
+		"associations": "**/*.md"
+	},
+	"plugins": [
+		"npm:@dprint/typescript@0.96.1",
+		"npm:@dprint/json@0.23.0",
+		"npm:@dprint/markdown@0.23.2",
+		"npm:@dprint/toml@0.8.0",
+		"npm:@dprint/csharpier@0.3.2",
+		"npm:@dprint/ruff@0.8.5",
+		"npm:dprint-plugin-yaml@0.6.0",
+		"npm:dprint-plugin-pwsh@0.2.0",
+		"npm:dprint-plugin-malva@0.16.0",
+		"npm:dprint-plugin-markup@0.27.3",
+		"https://plugins.dprint.dev/shfmt-0.3.0.wasm",
+		"npm:@dprint/exec@0.9.0/plugin.json@d4f708dc00798b51013ca4e7c26a86656bfb31e7255cdcde28a487f86813e34d"
+	]
 }
