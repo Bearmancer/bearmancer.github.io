@@ -1,7 +1,7 @@
 /* lesson.css: the one shared stylesheet for every lesson, rules page, verify page and index.
-   Tufte-inspired: quiet paper, generous margins, serif text, print-first.
-   Pages link the single copy at the site root assets/; never restyle per page.
-   All font and size tokens live in the :root block. No other rule hardcodes a font-size or font-family. */
+	Tufte-inspired: quiet paper, generous margins, serif text, print-first.
+	Pages link the single copy at the site root assets/; never restyle per page.
+	All font and size tokens live in the :root block. No other rule hardcodes a font-size or font-family. */
 
 :root {
 	--ink: #201d1a;

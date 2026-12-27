@@ -1,6 +1,6 @@
 /* shell.js — renders the A-bar (topic picker, chapter picker, font menu, size menu, theme toggle)
-   and wires it. Persists font, size and theme in localStorage; every storage access is try/catch
-   wrapped since file:// and locked-down browsers can throw. */
+	and wires it. Persists font, size and theme in localStorage; every storage access is try/catch
+	wrapped since file:// and locked-down browsers can throw. */
 (function() {
 	var FONTS = [
 		["Literata", "Literata:opsz,wght@7..72,400;7..72,600"],
