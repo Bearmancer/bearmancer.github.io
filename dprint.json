@@ -36,7 +36,13 @@
 		"**/*.scss",
 		"**/*.html",
 		"**/*.jsx",
-		"**/*.tsx"
+		"**/*.tsx",
+		"**/*.less",
+		"**/*.vue",
+		"**/*.svelte",
+		"**/*.svg",
+		"**/*.sh",
+		"**/*.bash"
 	],
 	"excludes": [
 		"**/*-lock.json",
@@ -52,6 +58,7 @@
 		"npm:dprint-plugin-yaml@0.6.0",
 		"npm:dprint-plugin-pwsh@0.2.0",
 		"npm:dprint-plugin-malva@0.16.0",
-		"npm:dprint-plugin-markup@0.27.3"
+		"npm:dprint-plugin-markup@0.27.3",
+		"https://plugins.dprint.dev/shfmt-0.3.0.wasm"
 	]
 }
