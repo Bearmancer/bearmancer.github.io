@@ -10,4 +10,4 @@ permissions:
 
 jobs:
     format:
-        uses: Bearmancer/skills/.github/workflows/format.yml@37bc4a4441173a5a0dc3ee5865db52a3f29ccc24
+        uses: Bearmancer/skills/.github/workflows/format.yml@79f908361f6d7ac8fdecd7600e3d42ac5ee54eaf
