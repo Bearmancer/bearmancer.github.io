@@ -1,6 +1,6 @@
 # Issue tracker: Fibery
 
-Issues, plans and specs live in Fibery, never in GitHub Issues. The owner's shared agent rules say how to work there, and they win over a skill's defaults: `~/.config/opencode/AGENTS.md` on the owner's PC.
+Issues, plans and specs live in Fibery, never in GitHub Issues.
 
 - **Repo row**: `Bearmancer GitHub Page`.
 - **Naming an issue**: `Fibery #<public id>`. A pull request names its issue; merging does not close it.
