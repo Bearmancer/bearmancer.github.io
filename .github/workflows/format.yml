@@ -1,0 +1,13 @@
+name: format
+
+on:
+    push:
+        branches:
+            -   "**"
+
+permissions:
+    contents: write
+
+jobs:
+    format:
+        uses: Bearmancer/bearmancer-skills/.github/workflows/format.yml@main
